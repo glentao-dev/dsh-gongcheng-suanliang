@@ -1,0 +1,89 @@
+{
+  "format": 1,
+  "title": {
+    "en": "glentao-dev construction cost skills",
+    "zh": "glentao-dev 建筑工程造价能力"
+  },
+  "description": {
+    "en": "Official-format DSH Discover index for the open-source gongcheng-suanliang construction cost skill bundle.",
+    "zh": "开源 gongcheng-suanliang 建筑工程造价技能插件的 DSH Discover format-1 索引。"
+  },
+  "metadata": {
+    "categories": {
+      "engineering": {
+        "title": {
+          "en": "Engineering",
+          "zh": "建筑工程"
+        }
+      }
+    },
+    "labels": {
+      "construction": {
+        "title": {
+          "en": "Construction",
+          "zh": "建筑工程"
+        }
+      },
+      "cost": {
+        "title": {
+          "en": "Cost estimation",
+          "zh": "工程造价"
+        }
+      },
+      "takeoff": {
+        "title": {
+          "en": "Quantity takeoff",
+          "zh": "工程算量"
+        }
+      },
+      "china": {
+        "title": {
+          "en": "China",
+          "zh": "中国大陆"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-gongcheng-suanliang",
+      "title": {
+        "en": "Construction cost estimation",
+        "zh": "建筑工程造价能力"
+      },
+      "description": {
+        "en": "Evidence-traced construction cost skill for takeoff, quota consumption, market prices, fee build-up and bid checks. Never invents prices or quantities.",
+        "zh": "提供可追溯的工程算量、定额人材机消耗量、市场询价、取费汇总与报价复核规则。缺价、缺定额或依据不足时保留待核项，不编造价格、定额或工程量。"
+      },
+      "icon": "icons/gongcheng-suanliang.svg",
+      "author": "glentao-dev",
+      "homepage": "https://github.com/glentao-dev/dsh-gongcheng-suanliang#readme",
+      "repository": {
+        "url": "https://github.com/glentao-dev/dsh-gongcheng-suanliang"
+      },
+      "metadata": {
+        "category": "engineering",
+        "labels": [
+          "construction",
+          "cost",
+          "takeoff",
+          "china"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797649440,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/glentao-dev/dsh-gongcheng-suanliang",
+            "commit": "1a8c14d9a7e6afebebe636efb407ec40e6fbd6a1"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        }
+      ]
+    }
+  ]
+}
