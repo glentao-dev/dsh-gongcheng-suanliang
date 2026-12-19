@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Construction cost estimation",
+    "description": "Adds a construction-cost skill for quantity takeoff, regional quota consumption, source-traced material prices, fee build-up, and bid-risk checks. Evidence and explicit open items gate every result; prices, quotas and quantities are never invented."
+  }
+}

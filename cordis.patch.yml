@@ -1,0 +1,4 @@
+# Profile-bundle layer: mounts the packaged construction-cost skill provider.
+- insert:
+    - id: gongcheng-suanliang
+      name: 'dsh-gongcheng-suanliang'

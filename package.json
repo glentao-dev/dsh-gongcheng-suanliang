@@ -1,0 +1,62 @@
+{
+  "name": "dsh-gongcheng-suanliang",
+  "version": "0.1.0",
+  "description": "Construction cost capability for DeepSeek Harness: source-traced quantity takeoff, regional quota consumption, market-price evidence, fee build-up and bid-risk checks for Chinese construction projects.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "skills",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "icon": "./icon.svg",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "agent-skills",
+    "construction",
+    "cost-estimation",
+    "quantity-takeoff",
+    "bill-of-quantities",
+    "engineering",
+    "china"
+  ],
+  "author": "glentao-dev",
+  "license": "MIT",
+  "homepage": "https://github.com/glentao-dev/dsh-gongcheng-suanliang#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/glentao-dev/dsh-gongcheng-suanliang.git"
+  },
+  "bugs": {
+    "url": "https://github.com/glentao-dev/dsh-gongcheng-suanliang/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4",
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node test/smoke.mjs",
+    "prepack": "node test/smoke.mjs"
+  }
+}
